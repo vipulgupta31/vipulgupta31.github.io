@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Vipul Gupta QA portfolio</title>
-<meta name="claude:search" content="Portfolio website for Vipul Gupta, a Test Lead and QA Lead with a fintech and payments background. Visitors read his impact numbers, services, work history and toolkit, switch between full-time, part-time, contract and freelance engagement modes, and reach him by email or LinkedIn. Navy and white with magenta accents and a large pinned-beetle drawing. Also called a personal site, online resume or CV site.">
+<meta name="claude:search" content="Portfolio website for Vipul Gupta, a Test Lead and QA Lead with a fintech and payments background. Visitors read his impact numbers, services, work history and toolkit, switch between full-time, part-time, contract and freelance engagement modes — the part-time, contract and freelance views also reveal his freelance engagements and technical writing — and reach him by email or LinkedIn. Navy and white with magenta accents and a large pinned-beetle drawing. Also called a personal site, online resume or CV site.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Vipul Gupta — Test Lead / QA Lead. 10+ years in software testing and QA, 7+ in fintech. Test strategy, QA leadership and automation with Selenium, Playwright, Rest Assured, Appium and Java.">
 <meta property="og:title" content="Vipul Gupta — Test Lead / QA Lead">
@@ -118,6 +118,9 @@ nav a:hover{text-decoration:underline}
 .job time{color:var(--soft);font-size:16px}
 .job .co{color:var(--soft);margin:2px 0 10px}
 .job li{margin:4px 0;max-width:70ch}
+#side-work{margin-top:48px}
+#side-work>h3{font-size:26px}
+.sw-note{color:var(--soft);font-size:15px;margin:8px 0 2px;max-width:70ch}
 @media(max-width:680px){.job{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="experience"><div class="in">
@@ -145,6 +148,22 @@ nav a:hover{text-decoration:underline}
 <li>Gathered test requirements, wrote test plans and reported test summaries and metrics; designed and ran manual test cases at every level.</li>
 <li>Maintained a hybrid Selenium and Rest Assured framework on TestNG, with daily Jenkins regression runs analysed each morning.</li>
 </ul></div></article>
+<div id="side-work" hidden>
+<h3>Freelance, contract &amp; part-time engagements</h3>
+<p class="sw-note">Run alongside my full-time roles — shown because you're viewing a part-time, contract or freelance engagement.</p>
+<article class="job"><time>Jan 2021 – present</time><div><h3>Technical Blogger — TestMu AI (formerly LambdaTest)</h3><ul>
+<li>Authored 25+ technical blogs under my own name and 50+ more as a ghostwriter, covering Selenium, Playwright, AI automation, API testing and cloud-based test execution.</li>
+<li>Implementation-focused tutorials, code examples, troubleshooting guides and best practices for software testing and automation audiences.</li>
+<li><a href="https://www.testmuai.com/learning-hub/author/vipul-gupta/">Published author profile on TestMu AI</a></li>
+</ul></div></article>
+<article class="job"><time>June 2026 – present</time><div><h3>AI Response Evaluator &amp; Reviewer — Micro1</h3><ul>
+<li>Evaluate AI-generated responses for instruction adherence, accuracy, reasoning quality and compliance with task-specific evaluation guidelines — 100+ hours completed.</li>
+<li>Review other evaluators' submissions for consistency and correctness before final sign-off — 30+ hours completed.</li>
+</ul></div></article>
+<article class="job"><time>Oct 2026 – present</time><div><h3>AI Generalist Expert — Mercor</h3><ul>
+<li>Create audio and video content on software engineering, QA automation and programming for AI training — 30+ hours of project work to date.</li>
+</ul></div></article>
+</div>
 </div></section>
 
 <style>
@@ -188,9 +207,9 @@ nav a:hover{text-decoration:underline}
 </div>
 <div id="offers" aria-live="polite">
 <div data-id="full-time"><h3>Test Lead, QA Lead or QA Manager roles</h3><p>I own QA strategy and release quality end to end — planning, execution, defect management, release readiness and the team that delivers it. Strongest in fintech and payments, across web, mobile and API platforms.</p></div>
-<div data-id="part-time" hidden><h3>A senior QA voice, a few days a week</h3><p>Test-strategy and process reviews, release-readiness criteria, QA metrics that mean something, and ongoing mentoring for your QA engineers — without a full-time seat.</p></div>
-<div data-id="contract" hidden><h3>Fixed-scope QA and automation engagements</h3><p>An automation framework built and handed over: Selenium or Playwright for web, Appium for mobile, Rest Assured for APIs — in Java with TestNG, wired into Jenkins or GitLab CI/CD with reporting your team can read.</p></div>
-<div data-id="freelance" hidden><h3>Project-based testing for startups and small teams</h3><p>API and regression coverage, a release audit, or an AI-assisted QA workflow set up on your product — scoped, delivered and documented so your team can run it after I leave.</p></div>
+<div data-id="part-time" hidden><h3>A senior QA voice, a few days a week</h3><p>Test-strategy and process reviews, release-readiness criteria, QA metrics that mean something, and ongoing mentoring for your QA engineers — without a full-time seat. Since 2021 I've run part-time work alongside full-time roles: 25+ bylined blogs for TestMu AI and AI-evaluation hours for Micro1 and Mercor. <a href="#side-work">See those engagements under Experience</a>.</p></div>
+<div data-id="contract" hidden><h3>Fixed-scope QA and automation engagements</h3><p>An automation framework built and handed over: Selenium or Playwright for web, Appium for mobile, Rest Assured for APIs — in Java with TestNG, wired into Jenkins or GitLab CI/CD with reporting your team can read. <a href="#side-work">My freelance and contract engagements since 2021 are listed under Experience</a>.</p></div>
+<div data-id="freelance" hidden><h3>Project-based testing for startups and small teams</h3><p>API and regression coverage, a release audit, or an AI-assisted QA workflow set up on your product — scoped, delivered and documented so your team can run it after I leave. I also take on technical writing — 25+ bylined tutorials for TestMu AI (75+ including ghostwritten) on Selenium, Playwright and API testing. <a href="#side-work">See my freelance engagements under Experience</a>.</p></div>
 </div>
 <div class="row">
 <a class="btn main" id="mailcta" href="mailto:vipul31gupta@gmail.com?subject=Full-time%20QA%20leadership%20role">Email me</a>
@@ -209,6 +228,7 @@ const subj={'full-time':'Full-time QA leadership role','part-time':'Part-time QA
 const show=id=>{if(!subj[id])id='full-time';
 modes.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
 offers.forEach(o=>o.hidden=o.dataset.id!==id);
+document.getElementById('side-work').hidden=id==='full-time';
 mail.href='mailto:vipul31gupta@gmail.com?subject='+encodeURIComponent(subj[id])};
 document.getElementById('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(b.dataset.id);history.replaceState(null,'','#'+b.dataset.id)}});
 const route=()=>{const h=location.hash.slice(1);if(subj[h]){show(h);document.getElementById('hire').scrollIntoView()}};
